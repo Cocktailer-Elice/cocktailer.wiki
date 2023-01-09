@@ -1,0 +1,8 @@
+![1  메인 페이지](https://user-images.githubusercontent.com/100356649/211311783-268d4dd3-b5d3-45ec-9f4f-2be9af54970c.gif)
+![2  회원가입](https://user-images.githubusercontent.com/100356649/211310725-992a6117-2bd1-4c0d-b368-93e47a9e6f74.gif)
+![3  로그인](https://user-images.githubusercontent.com/100356649/211310726-c9f5e719-e609-4023-8382-4cb1b5237f6b.gif)
+![4  칵시피](https://user-images.githubusercontent.com/100356649/211310728-046a2a36-534e-4c3d-a2cb-432cdbe93fb3.gif)
+![5  칵플로우](https://user-images.githubusercontent.com/100356649/211310707-2401321c-f6e4-438d-bbb1-7c98530948ac.gif)
+![6  칵고리즘](https://user-images.githubusercontent.com/100356649/211310713-dd2720cc-778a-4005-96e7-8bfb4dab665c.gif)
+![7  마이페이지 - 개인정보 수정](https://user-images.githubusercontent.com/100356649/211310714-9c335e4e-841f-4d4b-bdfc-4803c71e3451.gif)
+![8  마이페이지 - 내가 작성한 게시물 확인](https://user-images.githubusercontent.com/100356649/211310715-9386d0d1-1ab0-4069-b4ac-9cfbeef64cac.gif)
